@@ -1838,13 +1838,18 @@
   },
   {
    "date": "2026-12-02",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-12-03",
    "level": 0,
    "count": 0
   }
  ],
- "total": 182,
+ "total": 183,
  "longestStreak": 74,
- "currentStreak": 0,
+ "currentStreak": 1,
  "from": "2025-11-30",
- "to": "2026-12-02"
+ "to": "2026-12-03"
 }
